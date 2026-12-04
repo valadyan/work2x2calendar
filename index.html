@@ -102,43 +102,51 @@
   /* ======== ЭКСПОРТ: годовой календарь ======== */
   .year-calendar{
     position:fixed; left:-99999px; top:0;
-    width:1600px; padding:50px 40px 40px;
+    width:1600px; padding:56px 44px 48px;
     background:#f4f6f8; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
     color:#2c3e50;
   }
-  .yc-header{ text-align:center; margin-bottom:30px; }
-  .yc-header h2{ font-size:56px; margin:0 0 6px; font-weight:800; color:#2c3e50; }
-  .yc-header .yc-sub{ font-size:24px; color:#7f8c8d; }
-  .yc-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .yc-header{ text-align:center; margin-bottom:36px; }
+  .yc-header h2{
+    font-size:72px; margin:0 0 10px; font-weight:800; color:#2c3e50;
+    letter-spacing:-1px;
+  }
+  .yc-header .yc-sub{ font-size:30px; color:#7f8c8d; font-weight:500; }
+
+  .yc-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+
   .yc-month{
-    background:#fff; border-radius:16px; padding:16px 14px;
-    box-shadow:0 2px 10px rgba(0,0,0,.06);
+    background:#fff; border-radius:18px; padding:20px 16px 18px;
+    box-shadow:0 2px 12px rgba(0,0,0,.07);
   }
-  .yc-month-title{ text-align:center; font-size:26px; font-weight:800; margin:0 0 10px; color:#2c3e50; }
+  .yc-month-title{
+    text-align:center; font-size:44px; font-weight:800;
+    margin:0 0 14px; color:#2c3e50;
+  }
   .yc-dow{
-    text-align:center; font-size:13px; font-weight:800; color:#7f8c8d;
-    padding:3px 0; text-transform:uppercase;
+    text-align:center; font-size:26px; font-weight:800; color:#7f8c8d;
+    padding:4px 0; text-transform:uppercase;
   }
-  .yc-cells{ display:grid; grid-template-columns:repeat(7,1fr); gap:3px; }
+  .yc-cells{ display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
   .yc-day{
-    aspect-ratio:1/1; border-radius:6px; border:1px solid #e0e5ea;
+    aspect-ratio:1/1; border-radius:8px; border:1px solid #e0e5ea;
     background:#fff; display:flex; align-items:center; justify-content:center;
-    font-size:16px; font-weight:600; color:#2c3e50;
+    font-size:34px; font-weight:600; color:#2c3e50;
     min-width:0; min-height:0;
   }
   .yc-day.empty{background:transparent; border:none;}
   .yc-day.work{background:#ffd6d1; border-color:#e74c3c; color:#a93226; font-weight:800;}
   .yc-day.off{background:#eceff1; border-color:#95a5a6; color:#5d6d6e; font-weight:800;}
-  .yc-day.today{outline:3px solid #3498db; outline-offset:0;}
+  .yc-day.today{outline:4px solid #3498db; outline-offset:0;}
 
   .yc-legend{
-    display:flex; justify-content:center; gap:40px; margin-top:30px;
-    font-size:22px; font-weight:600; color:#7f8c8d;
+    display:flex; justify-content:center; gap:52px; margin-top:38px;
+    font-size:28px; font-weight:600; color:#7f8c8d;
   }
-  .yc-legend span{ display:flex; align-items:center; gap:10px; }
+  .yc-legend span{ display:flex; align-items:center; gap:12px; }
   .yc-legend i{
-    display:inline-block; width:26px; height:26px; border-radius:6px;
-    border:2px solid;
+    display:inline-block; width:32px; height:32px; border-radius:8px;
+    border:3px solid;
   }
   .yc-legend .lg-work{background:#ffd6d1; border-color:#e74c3c;}
   .yc-legend .lg-off{background:#eceff1; border-color:#95a5a6;}
